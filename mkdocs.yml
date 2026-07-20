@@ -1,0 +1,34 @@
+site_name: Cynefin
+site_description: 'Routes any decision or problem through the Cynefin framework — read the constraints, place the domain, apply the matching response.'
+site_url: https://88plug.github.io/cynefin/
+repo_url: https://github.com/88plug/cynefin
+repo_name: 88plug/cynefin
+edit_uri: edit/main/docs/
+use_directory_urls: true
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - navigation.instant
+    - content.code.copy
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      toggle: {icon: material/weather-night, name: Switch to dark mode}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      toggle: {icon: material/weather-sunny, name: Switch to light mode}
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - def_list
+  - footnotes
+  - tables
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.details
+  - toc:
+      permalink: true

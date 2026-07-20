@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "cynefin",
+  "displayName": "Cynefin",
+  "description": "Routes any decision, problem, or approach through Dave Snowden's Cynefin framework before you act: read the constraints, place the domain (Clear / Complicated / Complex / Chaotic — or admit Disorder), and apply the matching response (sense-categorize / sense-analyze / probe-sense / act-sense). Fires a conditional UserPromptSubmit nudge on decision/problem/incident language, primed at SessionStart. Enforces sense-making not categorization (never a 2x2), a safe-to-fail probe portfolio in the Complex domain, and the Clear-to-Chaotic cliff warning.",
+  "author": {
+    "name": "88plug",
+    "email": "andrew@88plug.com"
+  },
+  "license": "FSL-1.1-ALv2",
+  "homepage": "https://github.com/88plug/cynefin",
+  "repository": "https://github.com/88plug/cynefin.git",
+  "keywords": [
+    "claude-code",
+    "claude",
+    "anthropic",
+    "ai",
+    "llm",
+    "ai-agents",
+    "developer-tools",
+    "productivity",
+    "automation",
+    "cli",
+    "claude-code-plugin",
+    "claude-skills",
+    "cynefin",
+    "sense-making",
+    "decision-making",
+    "complexity",
+    "safe-to-fail",
+    "problem-solving",
+    "frameworks",
+    "guardrails"
+  ],
+
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/prime.sh\"", "timeout": 10 }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "bash \"${CLAUDE_PLUGIN_ROOT}/hooks/nudge.sh\"", "timeout": 10 }
+        ]
+      }
+    ]
+  },
+
+  "skills": "./skills",
+  "commands": "./commands"
+}

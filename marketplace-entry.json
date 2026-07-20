@@ -1,0 +1,19 @@
+{
+  "name": "cynefin",
+  "source": {
+    "source": "url",
+    "url": "https://github.com/88plug/cynefin.git"
+  },
+  "description": "Routes any decision, problem, or approach through Dave Snowden's Cynefin framework before you act: read the constraints, place the domain (Clear / Complicated / Complex / Chaotic — or admit Disorder), apply the matching response, and for Complex design a safe-to-fail probe portfolio. Conditional UserPromptSubmit nudge on decision/problem language + SessionStart primer. Sense-making, never a 2x2.",
+  "category": "productivity",
+  "tags": [
+    "type:plugin",
+    "cynefin",
+    "sense-making",
+    "decision-making",
+    "complexity",
+    "safe-to-fail",
+    "problem-solving"
+  ],
+  "homepage": "https://github.com/88plug/cynefin"
+}
