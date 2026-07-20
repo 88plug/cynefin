@@ -1,5 +1,3 @@
-<div align="center">
-
 # Cynefin
 
 **Route any decision or problem through the Cynefin framework — read the constraints, place the domain, apply the matching response. Sense-making, never a 2x2.**
@@ -9,7 +7,6 @@
 [![Claude Code plugin](https://img.shields.io/badge/Claude%20Code-plugin-8A2BE2?style=flat)](https://github.com/88plug/claude-code-plugins)
 [![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/88plug/cynefin)
 
-</div>
 
 Cynefin (Dave Snowden) matches your **response** to the **kind** of problem you
 face. The value is upstream of solving: pick the wrong domain and the right
